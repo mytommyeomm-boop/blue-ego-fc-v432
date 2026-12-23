@@ -1,0 +1,5 @@
+- Uint8ClampedArray ที่เข้ากับ TS 5.6.3
+- scripts validate/export (tsx)
+- แก้ตัวเลือกทรงผมทับ PREV/NEXT
+- workflow: npm ci, export, ตรวจ APK, lockfile workflow
+- workflow: lockfile commit, MainActivity path from package, gradle wrapper check
